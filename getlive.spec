@@ -1,7 +1,7 @@
 Name: 	 	getlive
 Summary: 	Fetches mail from a Hotmail or Hotmail Live account
 Version: 	0.59
-Release: 	3
+Release: 	4
 Epoch:		1
 Source:		http://jaist.dl.sourceforge.net/sourceforge/getlive/%{name}-%{version}.tgz
 URL:		https://sourceforge.net/projects/getlive/
