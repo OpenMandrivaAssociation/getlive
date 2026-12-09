@@ -27,7 +27,8 @@ handling that broke after Microsoft changed the site.
 
 %install
 mkdir -p %{buildroot}%{_bindir}
-install -m 755 GetLive.pl SmtpAuthForward.pl SmtpForward.pl %{buildroot}%{_bindir}/
+# SmtpAuthForward.pl needs Net::SMTP_auth, which is not packaged.
+install -m 755 GetLive.pl SmtpForward.pl %{buildroot}%{_bindir}/
 
 %files
 %doc ChangeLog License Manual
